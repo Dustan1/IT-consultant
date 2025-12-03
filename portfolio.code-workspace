@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../portfolio"
+		},
+		{
+			"path": "../new work"
+		},
+		{
+			"path": "../careermap"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../my hydra"
+		}
+	],
+	"settings": {}
+}

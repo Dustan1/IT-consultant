@@ -25,30 +25,56 @@
     </style>
 </head>
 <body>
-   <nav class="flex flex-col md:flex-row justify-between py-9 px-15">
-     <div class="md:hidden flex items-center">
-        <button id="menu-btn" class="focus:outline-none">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </div>
+     <header >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
 
-        <div class="logo flex  gap-1">
+        <!-- Brand -->
+         <div class="logo flex  gap-1">
            <img class="h-7" src="../asset/landing logo (1).png" alt="" > 
            <h3 class="text-black font-medium">spinfluence</h3>
         </div>
-        <div class="nav-link flex  space-x-4 text-black font-medium   " id="mobile-menu">
-            <a href="#" class="text-blue underline ">Home</a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex items-center space-x-6  text-xs">
+          <a href="#" class="text-blue underline ">Home</a>
             <a href="#">Services</a>
             <a href="#" class="">About</a>
             <a href="#">Contact</a>
+        </nav>
+
+        <!-- Right actions (desktop) -->
+        
+
+        <!-- Mobile button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none">
+            <svg id="icon-open" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
         </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden ">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium  hover:bg-gray-800">Home</a>
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium  hover:bg-gray-800">services</a>
+         <a href="#" class="block px-3 py-2 rounded-md text-base font-medium  hover:bg-gray-800">About</a>
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium  hover:bg-gray-800">Contact</a>
        
-</nav> 
+        <!-- Mobile dropdown (click to toggle) -->
+        </div>
+    </div>
+  </header>
+
+  
 
 <div class="relative ml-8" style="background-image: url(../asset/background-image.png); height: 70vh; background-position: center; background-size: cover; background-repeat: no-repeat;background-attachment:fixed; filter: brightness(50%); " >
 <div class="text-white text-opacity-100 font-medium  text-center pt-40  ">
@@ -195,16 +221,16 @@
     </div>
  </div>
 
- <div class="mt-15 ml-10  flex-col md:flex-row  relative flex justify-end items-end text-center  ">
+ <div class="mt-15 max-w-4xl mx-auto flex-col md:flex-row  relative flex justify-end items-center text-center  ">
     <img class="h-[50vh] absolute top-[16%] right-[50%] " src="../asset/testimonial_1.jpg" alt="">
     
     <div>
-<img class="w-[60vw] h-[70vh]" src="../asset/base.png" alt="">
-<div class="absolute top-[20%] left-[60%] text-white ">
+<img class="w-[60vw] h-[70vh] w-full h-auto " src="../asset/base.png" alt="">
+<div class="absolute top-[20%] left-[28%] text-white text-center ">
     <h3 class=" text-2xl font-bold">Satisfied Customers</h3>
-    <p class="mt-7"><span class="text-2xl font-bold">“</span>Every detail has been taken care these team are <br> realy amazing and talented! They can help me with <br> fast and accurate solutions to all kinds of issues. <br> Love it! Five stars for them.</p>
-     <h4 class="mt-7">Joeby Ragpa</h4>
-     <h6><small>Associate</small></h6>
+    <p class="mt-7 text-center "><span class="text-2xl font-bold">“</span>Every detail has been taken care these team are <br> realy amazing and talented! They can help me with <br> fast and accurate solutions to all kinds of issues. <br> Love it! Five stars for them.</p>
+     <h4 class="mt-7 text-center ">Joeby Ragpa</h4>
+     <h6 class="text-center "><small>Associate</small></h6>
 </div>
 </div>
 </div>
@@ -250,14 +276,14 @@
 </div>
 
 <div  class="text-white mt-15 ml-8" style="background-image: url(../asset/cta_img.jpg); height: 70vh; background-position: center; background-size: cover; background-repeat: no-repeat;background-attachment:fixe; filter: brightness(50%); " >
-<div class="text-center pt-50">
+<div class="text-center pt-30">
     <h3 class="text-2xl font-bold">Ready to get started? Get your <br> Finance out of the way</h3>
     <p class="mt-5"> If you deliver enough value, making money becomes the easy part. Why <br> should you be stressful? Let us make this easier for you.</p>
     <button class="bg-blue mt-5 px-5 pb-1 rounded-xl"><small>contact us</small></button>
 </div>
 </div>
 
-<div class=" flex justify-evenly gap-7 mt-15 ml-8">
+<div class=" flex justify-evenly gap-7 mt-5 ml-8">
 <div>
  <div class="logo flex  gap-1">
            <img class="h-7" src="../asset/landing logo (1).png" alt="" > 
@@ -281,8 +307,8 @@
 
 </div>
 
-<div class="flex justify-between gap-10 px-5 py-3">
-    <div class="flex gap-3 mt-20">
+<div class="flex flex-col md:flex-row justify-between  gap-10 px-9 py-3 ">
+    <div class="flex gap-3 mt-20 ">
             <div>About</div>
              <div>Services</div>
               <div>Pricing</div>
@@ -290,11 +316,11 @@
                 <div>Contacts</div>
         </div>
 
-    <div>
-        <p class="mt-20">© 2018 Casumi,Made by DeoThemes.</p>
-    </div>
+   
+ <p class=" mt-10'">© 2018 Casumi,Made by DeoThemes.</p>
+
 </div>
 
-<script src="script.js"></script>
+<script src="./script.js"></script>
 </body>
 </html>
